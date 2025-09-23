@@ -15,5 +15,5 @@ export const getProducts = async (category = "") => {
 
 // Get product image URL
 export const getProductImageUrl = (imagePath) => {
-  return `http://localhost:8080/api/products/images/${imagePath}`;
+  return `http://ec2-65-2-33-199.ap-south-1.compute.amazonaws.com:8080/api/products/images/${imagePath}`;
 };
